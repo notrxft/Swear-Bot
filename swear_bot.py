@@ -31,7 +31,7 @@ async def start(update: Update, context):
         await update.message.reply_text("Привет! Я бот, который отслеживает ненормативную лексику. Напишите мне сообщение!")
 
 def main():
-    bot_token = "7781488861:AAEgDf9N1DOeSc-sPfOXL-6AUO9lh4b1pUE"
+    #bot_token = "BOT-TOKEN"
 
     application = Application.builder().token(bot_token).build()
 
@@ -42,3 +42,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
